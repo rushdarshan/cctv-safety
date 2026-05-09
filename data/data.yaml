@@ -1,0 +1,32 @@
+# YOLOv8 Dataset Configuration for PPE Detection
+# Dataset from Roboflow: https://universe.roboflow.com/arzhizoo/ppe-detection-vkqtx/dataset/2
+
+# Dataset paths (relative to this file)
+path: .  # Dataset root directory (data/)
+train: train/images  # Train images
+val: val/images      # Validation images
+test: test/images    # Test images
+
+# Number of classes
+nc: 10
+
+# Class names (order matters - corresponds to class indices)
+names:
+  0: Boots              
+  1: Ear-protection     
+  2: Glass              
+  3: Glove             
+  4: Helmet             
+  5: Mask              
+  6: Person            
+  7: people             
+  8: safety vest       
+  9: without           
+
+# Dataset info
+roboflow:
+  workspace: arzhizoo
+  project: ppe-detection-vkqtx
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/arzhizoo/ppe-detection-vkqtx/dataset/2

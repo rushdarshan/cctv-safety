@@ -1,0 +1,24 @@
+# YOLOv8 PPE Detection - Simplified 5-class configuration
+
+path: .
+train: train_filtered/images
+val: val_filtered/images
+test: test_filtered/images
+
+nc: 5
+
+names:
+  0: Boots
+  1: Helmet
+  2: Person
+  3: people
+  4: safety vest
+
+# Dataset info
+roboflow:
+  workspace: arzhizoo
+  project: ppe-detection-vkqtx
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/arzhizoo/ppe-detection-vkqtx/dataset/2
+

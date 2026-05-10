@@ -82,6 +82,16 @@ cctv-safety/
 └── requirements.txt
 ```
 
+## Screenshots
+
+<img width="1763" height="955" alt="image" src="https://github.com/user-attachments/assets/02cddcad-77aa-4f23-bf1d-89f1559bf267" />
+<img width="1763" height="955" alt="image" src="https://github.com/user-attachments/assets/15d2bd9a-5cec-4cda-9a76-4eaed072d57a" />
+<img width="1763" height="955" alt="image" src="https://github.com/user-attachments/assets/1bac811b-28b6-4402-8847-d7758f4d8fa3" />
+<img width="1763" height="1024" alt="image" src="https://github.com/user-attachments/assets/dbf263db-d1b0-4666-b59f-46854786daae" />
+
+
+
+
 ## Notes
 
 - **GPU required** for real-time inference. Tested on RTX 4050 (6GB).
